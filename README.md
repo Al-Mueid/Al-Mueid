@@ -1,4 +1,4 @@
-## Hi there 👋
+## 🍂 Assalamualikum 
 
 <!--
 **Al-Mueid/Al-Mueid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,4 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-meet myself, Mustavi Al Mueid, a Compittitive Programmer, Software and AI enthusiasts. Love to solve problem related to REAL WORLD
+
+### Little bit INTRODUCTION
+
+Hey there, This is Mustavi. I am a Compittitive Programmer and Tech enthusiasts. Love to solve problem related to Math, Data Structures and Algorithms 
+
+
+<!--   comment   
+REAL WORLD challenges • Software, AI
+-->
