@@ -19,7 +19,8 @@ Here are some ideas to get you started:
 
 Hey there, This is Mustavi, a Compittitive Programmer and Tech enthusiasts. Love to solve problem related to Math, Data Structures and Algorithms 
 
-
+Languages: Cpp • Javascript • Python • Rust 
 <!--   comment   
 REAL WORLD challenges • Software, AI
+<h3> A LITTLE BIT INTRODUCTION </h3>
 -->
