@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### A LITTLE BIT INTRODUCTION
+<h3> A LITTLE BIT INTRODUCTION </h3>
 
 Hey there, This is Mustavi, a Compittitive Programmer and Tech enthusiasts. Love to solve problem related to Math, Data Structures and Algorithms 
 
