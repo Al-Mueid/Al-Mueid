@@ -15,9 +15,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### Little bit INTRODUCTION
+### A LITTLE BIT INTRODUCTION
 
-Hey there, This is Mustavi. I am a Compittitive Programmer and Tech enthusiasts. Love to solve problem related to Math, Data Structures and Algorithms 
+Hey there, This is Mustavi, a Compittitive Programmer and Tech enthusiasts. Love to solve problem related to Math, Data Structures and Algorithms 
 
 
 <!--   comment   
